@@ -7,7 +7,7 @@
 <meta name="description" content="Tumlii is a free food and symptom diary for heartburn, reflux and bloating. Note meals, sleep and stress, and see what your bad tummy days have in common.">
 <link rel="canonical" href="https://tumlii.com/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Tumlii"><meta property="og:title" content="Tumlii: food and symptom diary for reflux and tummy troubles"><meta property="og:description" content="Tumlii is a free food and symptom diary for heartburn, reflux and bloating. Note meals, sleep and stress, and see what your bad tummy days have in common."><meta property="og:url" content="https://tumlii.com/"><meta property="og:image" content="https://tumlii.com/assets/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tumlii.com/#org","name":"Tumlii","legalName":"LanceaTech Pte. Ltd.","url":"https://tumlii.com/","logo":"https://tumlii.com/icon-512.png","email":"support@tumlii.com"},{"@type":"WebSite","@id":"https://tumlii.com/#site","name":"Tumlii","url":"https://tumlii.com/","publisher":{"@id":"https://tumlii.com/#org"},"inLanguage":"en"},{"@type":"MobileApplication","name":"Tumlii","operatingSystem":"Android, iOS","applicationCategory":"HealthApplication","description":"Tumlii is a free food and symptom diary for heartburn, reflux and bloating. Note meals, sleep and stress, and see what your bad tummy days have in common.","url":"https://tumlii.com/","image":"https://tumlii.com/icon-512.png","publisher":{"@id":"https://tumlii.com/#org"},"inLanguage":["en","zh","ms","id","ta","ko","ja","de","fr"],"offers":[{"@type":"Offer","name":"Tumlii Free","price":"0","priceCurrency":"USD","availability":"https://schema.org/PreOrder"},{"@type":"Offer","name":"Tumlii Plus, monthly","price":"2.99","priceCurrency":"USD","availability":"https://schema.org/PreOrder"},{"@type":"Offer","name":"Tumlii Pro, monthly","price":"4.99","priceCurrency":"USD","availability":"https://schema.org/PreOrder"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://tumlii.com/#org","name":"Tumlii","legalName":"LanceaTech Pte. Ltd.","url":"https://tumlii.com/","logo":"https://tumlii.com/icon-512.png","email":"support@tumlii.com"},{"@type":"WebSite","@id":"https://tumlii.com/#site","name":"Tumlii","url":"https://tumlii.com/","publisher":{"@id":"https://tumlii.com/#org"},"inLanguage":"en"},{"@type":"MobileApplication","name":"Tumlii","operatingSystem":"Android, iOS","downloadUrl":"https://play.google.com/store/apps/details?id=com.lanceatech.tumlii","applicationCategory":"HealthApplication","description":"Tumlii is a free food and symptom diary for heartburn, reflux and bloating. Note meals, sleep and stress, and see what your bad tummy days have in common.","url":"https://tumlii.com/","image":"https://tumlii.com/icon-512.png","publisher":{"@id":"https://tumlii.com/#org"},"inLanguage":["en","zh","ms","id","ta","ko","ja","de","fr"],"offers":[{"@type":"Offer","name":"Tumlii Free","price":"0","priceCurrency":"USD"},{"@type":"Offer","name":"Tumlii Plus, monthly","price":"2.99","priceCurrency":"USD"},{"@type":"Offer","name":"Tumlii Pro, monthly","price":"4.99","priceCurrency":"USD"}]}]}</script>
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -72,6 +72,12 @@ p { text-wrap: pretty; }
 .btn:active { transform: translateY(1px); }
 .btn[disabled] { opacity: .6; cursor: progress; transform: none; }
 .btn.tonal { background: var(--butter); box-shadow: none; color: var(--ink); }
+.downloads { display: flex; align-items: center; flex-wrap: wrap; gap: 1rem; margin-top: 1.3rem; }
+.play-badge { display: inline-flex; flex: none; border-radius: 8px; }
+.play-badge img { display: block; width: 220px; height: auto; }
+.play-badge:hover { opacity: .85; }
+.iphone-waitlist { margin-top: 1rem; }
+.iphone-waitlist summary { cursor: pointer; color: var(--primary); font-weight: 800; }
 .field { height: 56px; min-width: 0; flex: 1; border-radius: 999px; border: 2px solid var(--outline); background: var(--surface); color: var(--ink); padding: 0 1.4rem; font: 500 1.0625rem Nunito, sans-serif; transition: border-color .2s; }
 .field::placeholder { color: var(--ink-muted); opacity: 1; }
 .field:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 4px color-mix(in srgb, var(--primary) 22%, transparent); }
@@ -283,7 +289,7 @@ footer .safety { background: var(--container); color: var(--ink); border-radius:
       <li><a href="#honest">Honest and careful</a></li>
       <li><a href="#plans">Plans</a></li>
       <li><a href="/learn/">Guides</a></li>
-      <li class="keep"><a class="tonal" href="signup.html">Get early access</a></li>
+      <li class="keep"><a class="tonal" href="https://play.google.com/store/apps/details?id=com.lanceatech.tumlii">Get the Android app</a></li>
     </ul>
   </nav>
 </header>
@@ -294,6 +300,12 @@ footer .safety { background: var(--container); color: var(--ink); border-radius:
       <div>
         <h1 id="hero-title">Is it <span class="ask">the coffee?<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14 C 50 4, 110 18, 196 8"/></svg></span> The <span class="ask">late dinners?<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 10 C 60 18, 130 2, 196 12"/></svg></span> <em>Let's find out together.</em></h1>
         <p class="lede">Tumlii is a simple food and symptom diary for heartburn, reflux, bloating and other tummy troubles. Note down what you eat, how you slept and how your tummy felt. Over time, Tumlii looks back over your days and shows you what your bad tummy days have in common.</p>
+        <div class="downloads">
+          <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.lanceatech.tumlii"><img src="assets/google-play-badge.png" width="646" height="250" alt="Get it on Google Play"></a>
+          <p>Available now on Android. Free to download.</p>
+        </div>
+        <details class="iphone-waitlist">
+          <summary>On iPhone? Get notified when it launches</summary>
         <form class="waitlist" id="waitlist" name="waitlist" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
           <input type="hidden" name="form-name" value="waitlist">
           <p hidden><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
@@ -302,13 +314,10 @@ footer .safety { background: var(--container); color: var(--ink); border-radius:
             <input class="field" id="wl-email" name="email" type="email" autocomplete="email" placeholder="your@email.com" required>
             <button class="btn" type="submit">Join the waitlist</button>
           </div>
-          <fieldset class="phone-pick">
-            <legend>My phone is</legend>
-            <label><input type="radio" name="phone" value="android"><span>Android</span></label>
-            <label><input type="radio" name="phone" value="iphone"><span>iPhone</span></label>
-          </fieldset>
-          <p class="status" id="wl-status" role="status" aria-live="polite">Early release: Android and iPhone, in December. We'll use your email only to tell you when Tumlii is ready for your phone.</p>
+          <input type="hidden" name="phone" value="iphone">
+          <p class="status" id="wl-status" role="status" aria-live="polite">We'll use your email only to tell you when Tumlii is ready for iPhone.</p>
         </form>
+        </details>
       </div>
       <div class="hero-buddy bob" aria-hidden="true">
         <div data-buddy="curious" id="hero-buddy"></div>
@@ -542,8 +551,8 @@ footer .safety { background: var(--container); color: var(--ink); border-radius:
   <section class="band join" id="join" aria-labelledby="join-title">
     <div class="wrap">
       <div>
-        <h2 id="join-title">Be first to try Tumlii</h2>
-        <p class="intro">Sign up for early access now. When the early release opens, we'll email you a link to download Tumlii, and you'll set your password in the app.</p>
+        <h2 id="join-title">Your tummy diary starts here</h2>
+        <p class="intro">Tumlii is now available on Google Play. Download it for free and set up your account in the app.</p>
         <ul>
           <li><svg viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>Note a meal in a few taps, or with a photo</li>
           <li><svg viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>See what your bad tummy days have in common</li>
@@ -551,11 +560,14 @@ footer .safety { background: var(--container); color: var(--ink); border-radius:
           <li><svg viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>Try one small change for two weeks and see how it compared</li>
           <li><svg viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></svg>Your diary stays locked on your phone</li>
         </ul>
-        <div class="release" aria-label="Early release dates">
-          <span><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg>Android <small>December 2026</small></span>
+        <div class="release" aria-label="App availability">
+          <span><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 18.5h3"/></svg>Android <small>Available now</small></span>
           <span><svg viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3"/><path d="M10.5 5.5h3"/></svg>iPhone <small>December 2026</small></span>
         </div>
-        <div class="actions"><a class="btn" href="signup.html">Get early access</a></div>
+        <div class="actions">
+          <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.lanceatech.tumlii"><img src="assets/google-play-badge.png" width="646" height="250" alt="Get it on Google Play" loading="lazy"></a>
+          <a href="signup.html">Get notified for iPhone</a>
+        </div>
       </div>
       <div class="buddy-wrap bob" aria-hidden="true"><div data-buddy="happy"></div></div>
     </div>
@@ -584,7 +596,7 @@ footer .safety { background: var(--container); color: var(--ink); border-radius:
         <details><summary>How sure are the calories?</summary><p>They&rsquo;re estimates, and the app shows how wide. They add up what&rsquo;s usually in a dish, or the grams you type in. They&rsquo;re not medical or dietary advice. If you have, or have had, an eating disorder, or a condition such as diabetes, talk to your doctor before using a calorie goal.</p></details>
         <details><summary>What does Tumlii cost?</summary><p>The diary is free, with ads. Tumlii Plus (US$2.99 a month) and Tumlii Pro (US$4.99 a month) take the ads away, add calories and weight goals, and read more photos. Every new account starts with a free week of Pro, without a card. See <a href="#plans">plans</a>.</p></details>
         <details><summary>Does it work with my health app?</summary><p>Yes, if you want it to. On Android, Tumlii can read sleep, workouts and weight from Health Connect. On iPhone, it reads the same from Apple Health. It never writes anything back.</p></details>
-        <details><summary>When can I start?</summary><p>The early release comes to Android phones and iPhone in December 2026. Leave your email at the top of this page, and we'll send you one email when it's ready for your phone.</p></details>
+        <details><summary>When can I start?</summary><p>Tumlii is available now on Android. <a href="https://play.google.com/store/apps/details?id=com.lanceatech.tumlii">Download it from Google Play</a> and create your account in the app. The iPhone release is planned for December 2026; <a href="signup.html">get notified when it's ready</a>.</p></details>
       </div>
     </div>
   </section>

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Create your Tumlii account</title>
-<meta name="description" content="Create your Tumlii account: a gentle tummy diary that finds out with you what your rough days have in common.">
+<title>Tumlii for iPhone: get notified</title>
+<meta name="description" content="Get notified when Tumlii launches on iPhone. Already on Android? Download your tummy diary from Google Play now.">
 <link rel="canonical" href="https://tumlii.com/signup.html">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -84,8 +84,9 @@ legend { font: 600 1.25rem Fredoka, sans-serif; margin-bottom: .6rem; }
 </header>
 <main class="wrap">
   <div class="side">
-    <h1>Get early access</h1>
-    <p>Tell us who you are and agree to the basics now. When the early release opens (Android and iPhone, in December), we'll email you a link to download Tumlii. You'll set your password in the app.</p>
+    <h1>Get notified for iPhone</h1>
+    <p>Android is available now. <a href="https://play.google.com/store/apps/details?id=com.lanceatech.tumlii">Download Tumlii on Google Play</a> and create your account in the app.</p>
+    <p>Waiting for iPhone? Sign up below and we'll email you when it's ready. You'll set your password in the app.</p>
     <div class="buddy" data-buddy="curious" aria-hidden="true"></div>
   </div>
   <form class="card" id="signup" name="early-access" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
@@ -95,11 +96,7 @@ legend { font: 600 1.25rem Fredoka, sans-serif; margin-bottom: .6rem; }
       <div class="f"><label for="name">Your name</label><input id="name" name="name" autocomplete="given-name" required><p class="err" id="name-err"></p></div>
       <div class="f"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required><p class="err" id="email-err"></p></div>
     </div>
-    <fieldset class="phone-pick">
-      <legend>My phone is</legend>
-      <label><input type="radio" name="phone" value="android"><span>Android</span></label>
-      <label><input type="radio" name="phone" value="iphone"><span>iPhone</span></label>
-    </fieldset>
+    <input type="hidden" name="phone" value="iphone">
     <fieldset>
       <legend>Please tick each of these</legend>
       <label class="ack"><input type="checkbox" name="ack" value="not_medical"><span>Tumlii is not medical advice. It doesn't diagnose or treat anything, and it doesn't replace a doctor.</span></label>
@@ -108,7 +105,7 @@ legend { font: 600 1.25rem Fredoka, sans-serif; margin-bottom: .6rem; }
       <label class="ack"><input type="checkbox" name="ack" value="no_expertise"><span>Tumlii and its makers aren't doctors, dietitians or food-safety experts. Its food and health information is general, from the sources in the <a href="index.html#faq">FAQ</a>. I agree to the <a href="terms.html">terms of use</a> and <a href="privacy.html">privacy policy</a>.</span></label>
       <label class="ack"><input type="checkbox" name="ack" value="own_risk"><span>I make my own health and food choices, at my own risk. Tumlii is not responsible for any health effects of how I use it.</span></label>
     </fieldset>
-    <button class="btn" type="submit" id="go" disabled>Get early access</button>
+    <button class="btn" type="submit" id="go" disabled>Notify me for iPhone</button>
     <p class="result" id="result" role="status" aria-live="polite" hidden></p>
     <p class="small">We use your name and email only to tell you when Tumlii is ready, and keep your ticks as a record that you agreed. Just want one email? <a href="index.html#waitlist">Join the waitlist</a> instead.</p>
   </form>
